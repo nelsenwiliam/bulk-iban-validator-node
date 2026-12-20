@@ -9,6 +9,7 @@
 // the rearranged number is body * 10^6 + head.
 // A line that cannot be valid (bad character, wrong shape, too long)
 // flips `skip` and the rest of the line is only scanned for its LF.
+// Valid iff the cleaned length is 15-34 and the rearranged mod-97 is 1.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const inDir = process.env.MAKEFUN_INPUT_DIR || '/input';
